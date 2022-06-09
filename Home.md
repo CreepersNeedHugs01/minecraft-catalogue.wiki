@@ -1,0 +1,1 @@
+Welcome to the minecraft-catalogue wiki! This wiki contains information on subjects related to the Minecraft Catalogue that may be useful.
