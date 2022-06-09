@@ -1,0 +1,1 @@
+**Internet Relay Chat**, or **IRC**, is an instant-messaging system. It allows for group messaging in channels and allows for private messaging with other users. Channel names always start with a hashtag (just like Discord channels). For example, Minecraft's IRC channel is `#minecraft`.
